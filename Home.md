@@ -8,3 +8,6 @@
   - https://github.com/kobeomseok95/meeron_backend
   - https://github.com/thombergs/buckpal
   - https://catsbi.oopy.io/c8b6d69c-1f61-4c72-98f0-6fc88ec7d787
+- Jacoco, SonarCloud
+  - https://techblog.woowahan.com/2661/
+  - https://learnote-dev.com/java/jacoco-적용하여-테스트-커버리지-체크하기/
